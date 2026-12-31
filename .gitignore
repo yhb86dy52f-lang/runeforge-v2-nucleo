@@ -29,3 +29,10 @@ RUNEFORGE_BACKUPS/
 *.tmp
 *.bak
 backups/
+
+# RF V272E ENV
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
